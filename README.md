@@ -102,7 +102,7 @@ The Claude prompt enforces 16 rules sourced from the team's style guide:
 
 - Active voice only — never "was added" or "is now available"
 - No "now"; no "public preview" (use "preview")
-- Automation Cloud Administration section always first, then alphabetical by product
+- Alphabetical by product
 - No product-name possessives ("the Orchestrator" not "Orchestrator's")
 - "lets you" not "allows you to"; no "simply/just/easily/quickly"
 - No vague quantifiers; no Latin abbreviations (e.g., no "e.g." or "i.e.")
