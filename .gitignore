@@ -1,0 +1,16 @@
+# Secrets & runtime config
+.env
+input.json
+draft_output.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+*.egg-info/
+
+# UiPath SDK internals
+.uipath/
+.agent/

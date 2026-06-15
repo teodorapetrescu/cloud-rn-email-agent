@@ -1,0 +1,13 @@
+[project]
+name = "cloud-rn-email-agent"
+version = "1.2.1"
+description = "Python agent that fetches product release notes from GitHub and generates a bi-weekly email draft using Claude"
+requires-python = ">=3.11"
+authors = [{name = "Teodora Petrescu"}]
+dependencies = [
+    "uipath>=2.0.0",
+    "anthropic>=0.25.0",
+    "requests>=2.31.0",
+]
+[tool.uipath]
+main = "main.py"
